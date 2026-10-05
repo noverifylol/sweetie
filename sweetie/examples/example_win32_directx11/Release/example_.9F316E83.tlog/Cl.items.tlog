@@ -1,0 +1,14 @@
+C:\Users\Lyapos\Desktop\phantom.us\imgui.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\imgui.obj
+C:\Users\Lyapos\Desktop\phantom.us\imgui_draw.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\imgui_draw.obj
+C:\Users\Lyapos\Desktop\phantom.us\imgui_freetype.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\imgui_freetype.obj
+C:\Users\Lyapos\Desktop\phantom.us\imgui_tables.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\imgui_tables.obj
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\imgui_widgets.obj
+C:\Users\Lyapos\Desktop\phantom.us\backends\imgui_impl_dx11.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\imgui_impl_dx11.obj
+C:\Users\Lyapos\Desktop\phantom.us\backends\imgui_impl_win32.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\imgui_impl_win32.obj
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\blur.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\blur.obj
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\gui.obj
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\main.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\main.obj
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\tab_aimbot.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\tab_aimbot.obj
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\tab_settings.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\tab_settings.obj
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\tab_visuals.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\tab_visuals.obj
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\tab_world.cpp;C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\tab_world.obj

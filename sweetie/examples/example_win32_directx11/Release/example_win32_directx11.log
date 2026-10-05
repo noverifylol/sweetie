@@ -1,0 +1,1438 @@
+﻿  imgui.cpp
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(12,9): warning C4005: DXGI_STATUS_OCCLUDED: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58984,9):
+      см. предыдущее определение "DXGI_STATUS_OCCLUDED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(13,9): warning C4005: DXGI_STATUS_CLIPPED: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58993,9):
+      см. предыдущее определение "DXGI_STATUS_CLIPPED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(14,9): warning C4005: DXGI_STATUS_NO_REDIRECTION: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59002,9):
+      см. предыдущее определение "DXGI_STATUS_NO_REDIRECTION"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(15,9): warning C4005: DXGI_STATUS_NO_DESKTOP_ACCESS: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59011,9):
+      см. предыдущее определение "DXGI_STATUS_NO_DESKTOP_ACCESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(16,9): warning C4005: DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59020,9):
+      см. предыдущее определение "DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(17,9): warning C4005: DXGI_STATUS_MODE_CHANGED: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59029,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(18,9): warning C4005: DXGI_STATUS_MODE_CHANGE_IN_PROGRESS: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59038,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGE_IN_PROGRESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(21,9): warning C4005: DXGI_ERROR_INVALID_CALL: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59053,9):
+      см. предыдущее определение "DXGI_ERROR_INVALID_CALL"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(22,9): warning C4005: DXGI_ERROR_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59062,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(23,9): warning C4005: DXGI_ERROR_MORE_DATA: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59071,9):
+      см. предыдущее определение "DXGI_ERROR_MORE_DATA"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(24,9): warning C4005: DXGI_ERROR_UNSUPPORTED: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59080,9):
+      см. предыдущее определение "DXGI_ERROR_UNSUPPORTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(25,9): warning C4005: DXGI_ERROR_DEVICE_REMOVED: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59089,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_REMOVED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(26,9): warning C4005: DXGI_ERROR_DEVICE_HUNG: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59098,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_HUNG"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(27,9): warning C4005: DXGI_ERROR_DEVICE_RESET: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59108,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_RESET"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(28,9): warning C4005: DXGI_ERROR_WAS_STILL_DRAWING: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59117,9):
+      см. предыдущее определение "DXGI_ERROR_WAS_STILL_DRAWING"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(29,9): warning C4005: DXGI_ERROR_FRAME_STATISTICS_DISJOINT: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59127,9):
+      см. предыдущее определение "DXGI_ERROR_FRAME_STATISTICS_DISJOINT"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(30,9): warning C4005: DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59136,9):
+      см. предыдущее определение "DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(31,9): warning C4005: DXGI_ERROR_DRIVER_INTERNAL_ERROR: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59146,9):
+      см. предыдущее определение "DXGI_ERROR_DRIVER_INTERNAL_ERROR"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(32,9): warning C4005: DXGI_ERROR_NONEXCLUSIVE: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59155,9):
+      см. предыдущее определение "DXGI_ERROR_NONEXCLUSIVE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(33,9): warning C4005: DXGI_ERROR_NOT_CURRENTLY_AVAILABLE: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59164,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_CURRENTLY_AVAILABLE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(34,9): warning C4005: DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59174,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(35,9): warning C4005: DXGI_ERROR_REMOTE_OUTOFMEMORY: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59183,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_OUTOFMEMORY"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(917,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59498,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(918,9): warning C4005: D3D11_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59507,9):
+      см. предыдущее определение "D3D11_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(919,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59517,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(920,9): warning C4005: D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59526,9):
+      см. предыдущее определение "D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(608,9): warning C4005: D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59474,9):
+      см. предыдущее определение "D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(609,9): warning C4005: D3D10_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "../../imgui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59483,9):
+      см. предыдущее определение "D3D10_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Desktop\phantom.us\imgui.cpp(3339,23): warning C4459: объявление "font" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(31,17):
+       см. объявление "font"
+  
+C:\Users\Lyapos\Desktop\phantom.us\imgui.cpp(5086,13): warning C4459: объявление "font" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(31,17):
+       см. объявление "font"
+  
+C:\Users\Lyapos\Desktop\phantom.us\imgui.cpp(5298,54): warning C4459: объявление "minimize_data" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(61,50):
+       см. объявление "minimize_data"
+  
+C:\Users\Lyapos\Desktop\phantom.us\imgui.cpp(5306,13): warning C4130: !=: логическая операция с адресом строковой константы
+C:\Users\Lyapos\Desktop\phantom.us\imgui.cpp(5296,103): warning C4100: "border": неиспользованный параметр
+C:\Users\Lyapos\Desktop\phantom.us\imgui.cpp(7166,36): warning C4459: объявление "font" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(31,17):
+       см. объявление "font"
+  
+C:\Users\Lyapos\Desktop\phantom.us\imgui.cpp(7184,30): warning C4459: объявление "font" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(31,17):
+       см. объявление "font"
+  
+C:\Users\Lyapos\Desktop\phantom.us\imgui.cpp(13617,17): warning C4459: объявление "font" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(31,17):
+       см. объявление "font"
+  
+C:\Users\Lyapos\Desktop\phantom.us\imgui.cpp(14297,35): warning C4459: объявление "font" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(31,17):
+       см. объявление "font"
+  
+  imgui_draw.cpp
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(12,9): warning C4005: DXGI_STATUS_OCCLUDED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58984,9):
+      см. предыдущее определение "DXGI_STATUS_OCCLUDED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(13,9): warning C4005: DXGI_STATUS_CLIPPED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58993,9):
+      см. предыдущее определение "DXGI_STATUS_CLIPPED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(14,9): warning C4005: DXGI_STATUS_NO_REDIRECTION: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59002,9):
+      см. предыдущее определение "DXGI_STATUS_NO_REDIRECTION"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(15,9): warning C4005: DXGI_STATUS_NO_DESKTOP_ACCESS: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59011,9):
+      см. предыдущее определение "DXGI_STATUS_NO_DESKTOP_ACCESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(16,9): warning C4005: DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59020,9):
+      см. предыдущее определение "DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(17,9): warning C4005: DXGI_STATUS_MODE_CHANGED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59029,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(18,9): warning C4005: DXGI_STATUS_MODE_CHANGE_IN_PROGRESS: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59038,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGE_IN_PROGRESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(21,9): warning C4005: DXGI_ERROR_INVALID_CALL: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59053,9):
+      см. предыдущее определение "DXGI_ERROR_INVALID_CALL"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(22,9): warning C4005: DXGI_ERROR_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59062,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(23,9): warning C4005: DXGI_ERROR_MORE_DATA: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59071,9):
+      см. предыдущее определение "DXGI_ERROR_MORE_DATA"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(24,9): warning C4005: DXGI_ERROR_UNSUPPORTED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59080,9):
+      см. предыдущее определение "DXGI_ERROR_UNSUPPORTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(25,9): warning C4005: DXGI_ERROR_DEVICE_REMOVED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59089,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_REMOVED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(26,9): warning C4005: DXGI_ERROR_DEVICE_HUNG: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59098,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_HUNG"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(27,9): warning C4005: DXGI_ERROR_DEVICE_RESET: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59108,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_RESET"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(28,9): warning C4005: DXGI_ERROR_WAS_STILL_DRAWING: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59117,9):
+      см. предыдущее определение "DXGI_ERROR_WAS_STILL_DRAWING"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(29,9): warning C4005: DXGI_ERROR_FRAME_STATISTICS_DISJOINT: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59127,9):
+      см. предыдущее определение "DXGI_ERROR_FRAME_STATISTICS_DISJOINT"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(30,9): warning C4005: DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59136,9):
+      см. предыдущее определение "DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(31,9): warning C4005: DXGI_ERROR_DRIVER_INTERNAL_ERROR: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59146,9):
+      см. предыдущее определение "DXGI_ERROR_DRIVER_INTERNAL_ERROR"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(32,9): warning C4005: DXGI_ERROR_NONEXCLUSIVE: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59155,9):
+      см. предыдущее определение "DXGI_ERROR_NONEXCLUSIVE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(33,9): warning C4005: DXGI_ERROR_NOT_CURRENTLY_AVAILABLE: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59164,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_CURRENTLY_AVAILABLE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(34,9): warning C4005: DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59174,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(35,9): warning C4005: DXGI_ERROR_REMOTE_OUTOFMEMORY: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59183,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_OUTOFMEMORY"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(917,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59498,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(918,9): warning C4005: D3D11_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59507,9):
+      см. предыдущее определение "D3D11_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(919,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59517,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(920,9): warning C4005: D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59526,9):
+      см. предыдущее определение "D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(608,9): warning C4005: D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59474,9):
+      см. предыдущее определение "D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(609,9): warning C4005: D3D10_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "../../imgui_draw.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59483,9):
+      см. предыдущее определение "D3D10_ERROR_FILE_NOT_FOUND"
+  
+  imgui_widgets.cpp
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(12,9): warning C4005: DXGI_STATUS_OCCLUDED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58984,9):
+      см. предыдущее определение "DXGI_STATUS_OCCLUDED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(13,9): warning C4005: DXGI_STATUS_CLIPPED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58993,9):
+      см. предыдущее определение "DXGI_STATUS_CLIPPED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(14,9): warning C4005: DXGI_STATUS_NO_REDIRECTION: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59002,9):
+      см. предыдущее определение "DXGI_STATUS_NO_REDIRECTION"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(15,9): warning C4005: DXGI_STATUS_NO_DESKTOP_ACCESS: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59011,9):
+      см. предыдущее определение "DXGI_STATUS_NO_DESKTOP_ACCESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(16,9): warning C4005: DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59020,9):
+      см. предыдущее определение "DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(17,9): warning C4005: DXGI_STATUS_MODE_CHANGED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59029,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(18,9): warning C4005: DXGI_STATUS_MODE_CHANGE_IN_PROGRESS: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59038,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGE_IN_PROGRESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(21,9): warning C4005: DXGI_ERROR_INVALID_CALL: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59053,9):
+      см. предыдущее определение "DXGI_ERROR_INVALID_CALL"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(22,9): warning C4005: DXGI_ERROR_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59062,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(23,9): warning C4005: DXGI_ERROR_MORE_DATA: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59071,9):
+      см. предыдущее определение "DXGI_ERROR_MORE_DATA"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(24,9): warning C4005: DXGI_ERROR_UNSUPPORTED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59080,9):
+      см. предыдущее определение "DXGI_ERROR_UNSUPPORTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(25,9): warning C4005: DXGI_ERROR_DEVICE_REMOVED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59089,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_REMOVED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(26,9): warning C4005: DXGI_ERROR_DEVICE_HUNG: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59098,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_HUNG"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(27,9): warning C4005: DXGI_ERROR_DEVICE_RESET: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59108,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_RESET"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(28,9): warning C4005: DXGI_ERROR_WAS_STILL_DRAWING: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59117,9):
+      см. предыдущее определение "DXGI_ERROR_WAS_STILL_DRAWING"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(29,9): warning C4005: DXGI_ERROR_FRAME_STATISTICS_DISJOINT: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59127,9):
+      см. предыдущее определение "DXGI_ERROR_FRAME_STATISTICS_DISJOINT"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(30,9): warning C4005: DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59136,9):
+      см. предыдущее определение "DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(31,9): warning C4005: DXGI_ERROR_DRIVER_INTERNAL_ERROR: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59146,9):
+      см. предыдущее определение "DXGI_ERROR_DRIVER_INTERNAL_ERROR"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(32,9): warning C4005: DXGI_ERROR_NONEXCLUSIVE: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59155,9):
+      см. предыдущее определение "DXGI_ERROR_NONEXCLUSIVE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(33,9): warning C4005: DXGI_ERROR_NOT_CURRENTLY_AVAILABLE: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59164,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_CURRENTLY_AVAILABLE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(34,9): warning C4005: DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59174,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(35,9): warning C4005: DXGI_ERROR_REMOTE_OUTOFMEMORY: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59183,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_OUTOFMEMORY"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(917,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59498,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(918,9): warning C4005: D3D11_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59507,9):
+      см. предыдущее определение "D3D11_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(919,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59517,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(920,9): warning C4005: D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59526,9):
+      см. предыдущее определение "D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(608,9): warning C4005: D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59474,9):
+      см. предыдущее определение "D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(609,9): warning C4005: D3D10_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "../../imgui_widgets.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59483,9):
+      см. предыдущее определение "D3D10_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(517,142): warning C4390: ";": обнаружен пустой контролируемый оператор; это правильно?
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(504,18): warning C4189: child_window: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1086,81): warning C4100: "hint": неиспользованный параметр
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1093,23): warning C4189: style: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1146,23): warning C4189: style: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1191,23): warning C4189: style: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1245,23): warning C4189: style: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1346,14): warning C4130: ==: логическая операция с адресом строковой константы
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1348,19): warning C4130: ==: логическая операция с адресом строковой константы
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1350,19): warning C4130: ==: логическая операция с адресом строковой константы
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1352,19): warning C4130: ==: логическая операция с адресом строковой константы
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1354,19): warning C4130: ==: логическая операция с адресом строковой константы
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1318,11): warning C4189: deltatime: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1313,9): warning C4101: current_tab: неиспользованная локальная переменная
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1297,23): warning C4189: style: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1561,17): warning C4100: "flags": неиспользованный параметр
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(1860,21): warning C4189: thickness: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(2693,19): warning C4189: g: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(3755,17): warning C4189: value_buf_end: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(4467,13): warning C4459: объявление "font" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(31,17):
+       см. объявление "font"
+  
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(6454,153): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(6214,99): warning C4100: "ref_col": неиспользованный параметр
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(6253,11): warning C4189: square_sz: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(6259,11): warning C4189: bars_triangles_half_sz: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(6383,17): warning C4189: col_midgrey: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(6468,106): warning C4100: "size_arg": неиспользованный параметр
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(6476,17): warning C4189: default_size: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(6474,19): warning C4189: g: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(5901,13): warning C4505: "ColorEditRestoreH": неиспользованная функция с внутренним связыванием удалена
+C:\Users\Lyapos\Desktop\phantom.us\imgui_widgets.cpp(6193,13): warning C4505: "RenderArrowsForVerticalBar": неиспользованная функция с внутренним связыванием удалена
+  gui.cpp
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(1,9): warning C4005: IMGUI_DEFINE_MATH_OPERATORS: изменение макроопределения
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(1,9):
+      "IMGUI_DEFINE_MATH_OPERATORS" ранее объявлен в командной строке
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(12,9): warning C4005: DXGI_STATUS_OCCLUDED: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58984,9):
+      см. предыдущее определение "DXGI_STATUS_OCCLUDED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(13,9): warning C4005: DXGI_STATUS_CLIPPED: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58993,9):
+      см. предыдущее определение "DXGI_STATUS_CLIPPED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(14,9): warning C4005: DXGI_STATUS_NO_REDIRECTION: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59002,9):
+      см. предыдущее определение "DXGI_STATUS_NO_REDIRECTION"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(15,9): warning C4005: DXGI_STATUS_NO_DESKTOP_ACCESS: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59011,9):
+      см. предыдущее определение "DXGI_STATUS_NO_DESKTOP_ACCESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(16,9): warning C4005: DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59020,9):
+      см. предыдущее определение "DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(17,9): warning C4005: DXGI_STATUS_MODE_CHANGED: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59029,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(18,9): warning C4005: DXGI_STATUS_MODE_CHANGE_IN_PROGRESS: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59038,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGE_IN_PROGRESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(21,9): warning C4005: DXGI_ERROR_INVALID_CALL: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59053,9):
+      см. предыдущее определение "DXGI_ERROR_INVALID_CALL"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(22,9): warning C4005: DXGI_ERROR_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59062,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(23,9): warning C4005: DXGI_ERROR_MORE_DATA: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59071,9):
+      см. предыдущее определение "DXGI_ERROR_MORE_DATA"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(24,9): warning C4005: DXGI_ERROR_UNSUPPORTED: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59080,9):
+      см. предыдущее определение "DXGI_ERROR_UNSUPPORTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(25,9): warning C4005: DXGI_ERROR_DEVICE_REMOVED: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59089,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_REMOVED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(26,9): warning C4005: DXGI_ERROR_DEVICE_HUNG: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59098,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_HUNG"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(27,9): warning C4005: DXGI_ERROR_DEVICE_RESET: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59108,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_RESET"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(28,9): warning C4005: DXGI_ERROR_WAS_STILL_DRAWING: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59117,9):
+      см. предыдущее определение "DXGI_ERROR_WAS_STILL_DRAWING"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(29,9): warning C4005: DXGI_ERROR_FRAME_STATISTICS_DISJOINT: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59127,9):
+      см. предыдущее определение "DXGI_ERROR_FRAME_STATISTICS_DISJOINT"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(30,9): warning C4005: DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59136,9):
+      см. предыдущее определение "DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(31,9): warning C4005: DXGI_ERROR_DRIVER_INTERNAL_ERROR: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59146,9):
+      см. предыдущее определение "DXGI_ERROR_DRIVER_INTERNAL_ERROR"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(32,9): warning C4005: DXGI_ERROR_NONEXCLUSIVE: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59155,9):
+      см. предыдущее определение "DXGI_ERROR_NONEXCLUSIVE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(33,9): warning C4005: DXGI_ERROR_NOT_CURRENTLY_AVAILABLE: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59164,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_CURRENTLY_AVAILABLE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(34,9): warning C4005: DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59174,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(35,9): warning C4005: DXGI_ERROR_REMOTE_OUTOFMEMORY: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59183,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_OUTOFMEMORY"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(917,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59498,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(918,9): warning C4005: D3D11_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59507,9):
+      см. предыдущее определение "D3D11_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(919,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59517,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(920,9): warning C4005: D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59526,9):
+      см. предыдущее определение "D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(608,9): warning C4005: D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59474,9):
+      см. предыдущее определение "D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(609,9): warning C4005: D3D10_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59483,9):
+      см. предыдущее определение "D3D10_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(52,110): warning C4459: объявление "font" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(31,17):
+       см. объявление "font"
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(209,59): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(209,46): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(209,75): warning C4101: ImGuiWindowFlags_NoScrollbar: неиспользованная локальная переменная
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(222,59): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(222,46): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(248,16): warning C4244: =: преобразование "float" в "int", возможна потеря данных
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(390,9): warning C4459: объявление "size" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(65,19):
+       см. объявление "ui::size"
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(408,13): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(465,9): warning C4459: объявление "size" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(65,19):
+       см. объявление "ui::size"
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(485,9): warning C4189: total_width: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(509,9): warning C4459: объявление "size" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(65,19):
+       см. объявление "ui::size"
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(554,9): warning C4459: объявление "size" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(65,19):
+       см. объявление "ui::size"
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(611,9): warning C4459: объявление "size" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(65,19):
+       см. объявление "ui::size"
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(693,9): warning C4459: объявление "size" скрывает глобальное объявление
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.h(65,19):
+       см. объявление "ui::size"
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\algorithm(3799,24): warning C4244: =: преобразование "int" в "char", возможна потеря данных
+  (компиляция исходного файла "gui.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\algorithm(3799,24):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\gui.cpp(14,7):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_OutIt std::transform<std::_String_iterator<std::_String_val<std::_Simple_types<_Elem>>>,std::_String_iterator<std::_String_val<std::_Simple_types<_Elem>>>,to_lower::<lambda_1>>(const _InIt,const _InIt,_OutIt,_Fn)"
+          with
+          [
+              _OutIt=std::_String_iterator<std::_String_val<std::_Simple_types<char>>>,
+              _Elem=char,
+              _InIt=std::_String_iterator<std::_String_val<std::_Simple_types<char>>>,
+              _Fn=to_lower::<lambda_1>
+          ]
+  
+  main.cpp
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(12,9): warning C4005: DXGI_STATUS_OCCLUDED: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58984,9):
+      см. предыдущее определение "DXGI_STATUS_OCCLUDED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(13,9): warning C4005: DXGI_STATUS_CLIPPED: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58993,9):
+      см. предыдущее определение "DXGI_STATUS_CLIPPED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(14,9): warning C4005: DXGI_STATUS_NO_REDIRECTION: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59002,9):
+      см. предыдущее определение "DXGI_STATUS_NO_REDIRECTION"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(15,9): warning C4005: DXGI_STATUS_NO_DESKTOP_ACCESS: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59011,9):
+      см. предыдущее определение "DXGI_STATUS_NO_DESKTOP_ACCESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(16,9): warning C4005: DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59020,9):
+      см. предыдущее определение "DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(17,9): warning C4005: DXGI_STATUS_MODE_CHANGED: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59029,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(18,9): warning C4005: DXGI_STATUS_MODE_CHANGE_IN_PROGRESS: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59038,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGE_IN_PROGRESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(21,9): warning C4005: DXGI_ERROR_INVALID_CALL: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59053,9):
+      см. предыдущее определение "DXGI_ERROR_INVALID_CALL"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(22,9): warning C4005: DXGI_ERROR_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59062,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(23,9): warning C4005: DXGI_ERROR_MORE_DATA: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59071,9):
+      см. предыдущее определение "DXGI_ERROR_MORE_DATA"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(24,9): warning C4005: DXGI_ERROR_UNSUPPORTED: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59080,9):
+      см. предыдущее определение "DXGI_ERROR_UNSUPPORTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(25,9): warning C4005: DXGI_ERROR_DEVICE_REMOVED: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59089,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_REMOVED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(26,9): warning C4005: DXGI_ERROR_DEVICE_HUNG: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59098,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_HUNG"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(27,9): warning C4005: DXGI_ERROR_DEVICE_RESET: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59108,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_RESET"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(28,9): warning C4005: DXGI_ERROR_WAS_STILL_DRAWING: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59117,9):
+      см. предыдущее определение "DXGI_ERROR_WAS_STILL_DRAWING"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(29,9): warning C4005: DXGI_ERROR_FRAME_STATISTICS_DISJOINT: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59127,9):
+      см. предыдущее определение "DXGI_ERROR_FRAME_STATISTICS_DISJOINT"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(30,9): warning C4005: DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59136,9):
+      см. предыдущее определение "DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(31,9): warning C4005: DXGI_ERROR_DRIVER_INTERNAL_ERROR: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59146,9):
+      см. предыдущее определение "DXGI_ERROR_DRIVER_INTERNAL_ERROR"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(32,9): warning C4005: DXGI_ERROR_NONEXCLUSIVE: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59155,9):
+      см. предыдущее определение "DXGI_ERROR_NONEXCLUSIVE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(33,9): warning C4005: DXGI_ERROR_NOT_CURRENTLY_AVAILABLE: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59164,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_CURRENTLY_AVAILABLE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(34,9): warning C4005: DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59174,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(35,9): warning C4005: DXGI_ERROR_REMOTE_OUTOFMEMORY: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59183,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_OUTOFMEMORY"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(917,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59498,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(918,9): warning C4005: D3D11_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59507,9):
+      см. предыдущее определение "D3D11_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(919,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59517,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(920,9): warning C4005: D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59526,9):
+      см. предыдущее определение "D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(608,9): warning C4005: D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59474,9):
+      см. предыдущее определение "D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(609,9): warning C4005: D3D10_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "main.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59483,9):
+      см. предыдущее определение "D3D10_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\blur\directx_blur.h(70,30): warning C4100: "d": неиспользованный параметр
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\blur\directx_blur.h(85,52): warning C4100: "cmd": неиспользованный параметр
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\blur\directx_blur.h(85,32): warning C4100: "d": неиспользованный параметр
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\blur\directx_blur.h(95,167): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  (компиляция исходного файла "main.cpp")
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\main.cpp(5,9): warning C4005: IMGUI_DEFINE_MATH_OPERATORS: изменение макроопределения
+      C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\main.cpp(5,9):
+      "IMGUI_DEFINE_MATH_OPERATORS" ранее объявлен в командной строке
+  
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\main.cpp(105,190): warning C4244: аргумент: преобразование "float" в "int", возможна потеря данных
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\main.cpp(55,10): warning C4189: show_another_window: локальная переменная инициализирована, но не использована
+C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\main.cpp(20,10): warning C4189: previousState: локальная переменная инициализирована, но не использована
+  tab_aimbot.cpp
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(12,9): warning C4005: DXGI_STATUS_OCCLUDED: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58984,9):
+      см. предыдущее определение "DXGI_STATUS_OCCLUDED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(13,9): warning C4005: DXGI_STATUS_CLIPPED: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58993,9):
+      см. предыдущее определение "DXGI_STATUS_CLIPPED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(14,9): warning C4005: DXGI_STATUS_NO_REDIRECTION: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59002,9):
+      см. предыдущее определение "DXGI_STATUS_NO_REDIRECTION"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(15,9): warning C4005: DXGI_STATUS_NO_DESKTOP_ACCESS: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59011,9):
+      см. предыдущее определение "DXGI_STATUS_NO_DESKTOP_ACCESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(16,9): warning C4005: DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59020,9):
+      см. предыдущее определение "DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(17,9): warning C4005: DXGI_STATUS_MODE_CHANGED: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59029,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(18,9): warning C4005: DXGI_STATUS_MODE_CHANGE_IN_PROGRESS: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59038,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGE_IN_PROGRESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(21,9): warning C4005: DXGI_ERROR_INVALID_CALL: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59053,9):
+      см. предыдущее определение "DXGI_ERROR_INVALID_CALL"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(22,9): warning C4005: DXGI_ERROR_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59062,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(23,9): warning C4005: DXGI_ERROR_MORE_DATA: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59071,9):
+      см. предыдущее определение "DXGI_ERROR_MORE_DATA"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(24,9): warning C4005: DXGI_ERROR_UNSUPPORTED: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59080,9):
+      см. предыдущее определение "DXGI_ERROR_UNSUPPORTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(25,9): warning C4005: DXGI_ERROR_DEVICE_REMOVED: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59089,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_REMOVED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(26,9): warning C4005: DXGI_ERROR_DEVICE_HUNG: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59098,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_HUNG"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(27,9): warning C4005: DXGI_ERROR_DEVICE_RESET: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59108,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_RESET"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(28,9): warning C4005: DXGI_ERROR_WAS_STILL_DRAWING: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59117,9):
+      см. предыдущее определение "DXGI_ERROR_WAS_STILL_DRAWING"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(29,9): warning C4005: DXGI_ERROR_FRAME_STATISTICS_DISJOINT: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59127,9):
+      см. предыдущее определение "DXGI_ERROR_FRAME_STATISTICS_DISJOINT"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(30,9): warning C4005: DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59136,9):
+      см. предыдущее определение "DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(31,9): warning C4005: DXGI_ERROR_DRIVER_INTERNAL_ERROR: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59146,9):
+      см. предыдущее определение "DXGI_ERROR_DRIVER_INTERNAL_ERROR"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(32,9): warning C4005: DXGI_ERROR_NONEXCLUSIVE: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59155,9):
+      см. предыдущее определение "DXGI_ERROR_NONEXCLUSIVE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(33,9): warning C4005: DXGI_ERROR_NOT_CURRENTLY_AVAILABLE: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59164,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_CURRENTLY_AVAILABLE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(34,9): warning C4005: DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59174,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(35,9): warning C4005: DXGI_ERROR_REMOTE_OUTOFMEMORY: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59183,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_OUTOFMEMORY"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(917,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59498,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(918,9): warning C4005: D3D11_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59507,9):
+      см. предыдущее определение "D3D11_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(919,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59517,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(920,9): warning C4005: D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59526,9):
+      см. предыдущее определение "D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(608,9): warning C4005: D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59474,9):
+      см. предыдущее определение "D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(609,9): warning C4005: D3D10_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_aimbot.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59483,9):
+      см. предыдущее определение "D3D10_ERROR_FILE_NOT_FOUND"
+  
+  tab_settings.cpp
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(12,9): warning C4005: DXGI_STATUS_OCCLUDED: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58984,9):
+      см. предыдущее определение "DXGI_STATUS_OCCLUDED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(13,9): warning C4005: DXGI_STATUS_CLIPPED: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58993,9):
+      см. предыдущее определение "DXGI_STATUS_CLIPPED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(14,9): warning C4005: DXGI_STATUS_NO_REDIRECTION: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59002,9):
+      см. предыдущее определение "DXGI_STATUS_NO_REDIRECTION"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(15,9): warning C4005: DXGI_STATUS_NO_DESKTOP_ACCESS: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59011,9):
+      см. предыдущее определение "DXGI_STATUS_NO_DESKTOP_ACCESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(16,9): warning C4005: DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59020,9):
+      см. предыдущее определение "DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(17,9): warning C4005: DXGI_STATUS_MODE_CHANGED: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59029,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(18,9): warning C4005: DXGI_STATUS_MODE_CHANGE_IN_PROGRESS: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59038,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGE_IN_PROGRESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(21,9): warning C4005: DXGI_ERROR_INVALID_CALL: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59053,9):
+      см. предыдущее определение "DXGI_ERROR_INVALID_CALL"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(22,9): warning C4005: DXGI_ERROR_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59062,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(23,9): warning C4005: DXGI_ERROR_MORE_DATA: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59071,9):
+      см. предыдущее определение "DXGI_ERROR_MORE_DATA"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(24,9): warning C4005: DXGI_ERROR_UNSUPPORTED: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59080,9):
+      см. предыдущее определение "DXGI_ERROR_UNSUPPORTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(25,9): warning C4005: DXGI_ERROR_DEVICE_REMOVED: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59089,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_REMOVED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(26,9): warning C4005: DXGI_ERROR_DEVICE_HUNG: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59098,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_HUNG"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(27,9): warning C4005: DXGI_ERROR_DEVICE_RESET: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59108,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_RESET"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(28,9): warning C4005: DXGI_ERROR_WAS_STILL_DRAWING: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59117,9):
+      см. предыдущее определение "DXGI_ERROR_WAS_STILL_DRAWING"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(29,9): warning C4005: DXGI_ERROR_FRAME_STATISTICS_DISJOINT: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59127,9):
+      см. предыдущее определение "DXGI_ERROR_FRAME_STATISTICS_DISJOINT"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(30,9): warning C4005: DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59136,9):
+      см. предыдущее определение "DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(31,9): warning C4005: DXGI_ERROR_DRIVER_INTERNAL_ERROR: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59146,9):
+      см. предыдущее определение "DXGI_ERROR_DRIVER_INTERNAL_ERROR"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(32,9): warning C4005: DXGI_ERROR_NONEXCLUSIVE: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59155,9):
+      см. предыдущее определение "DXGI_ERROR_NONEXCLUSIVE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(33,9): warning C4005: DXGI_ERROR_NOT_CURRENTLY_AVAILABLE: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59164,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_CURRENTLY_AVAILABLE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(34,9): warning C4005: DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59174,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(35,9): warning C4005: DXGI_ERROR_REMOTE_OUTOFMEMORY: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59183,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_OUTOFMEMORY"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(917,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59498,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(918,9): warning C4005: D3D11_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59507,9):
+      см. предыдущее определение "D3D11_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(919,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59517,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(920,9): warning C4005: D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59526,9):
+      см. предыдущее определение "D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(608,9): warning C4005: D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59474,9):
+      см. предыдущее определение "D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(609,9): warning C4005: D3D10_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_settings.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59483,9):
+      см. предыдущее определение "D3D10_ERROR_FILE_NOT_FOUND"
+  
+  tab_visuals.cpp
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(12,9): warning C4005: DXGI_STATUS_OCCLUDED: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58984,9):
+      см. предыдущее определение "DXGI_STATUS_OCCLUDED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(13,9): warning C4005: DXGI_STATUS_CLIPPED: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58993,9):
+      см. предыдущее определение "DXGI_STATUS_CLIPPED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(14,9): warning C4005: DXGI_STATUS_NO_REDIRECTION: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59002,9):
+      см. предыдущее определение "DXGI_STATUS_NO_REDIRECTION"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(15,9): warning C4005: DXGI_STATUS_NO_DESKTOP_ACCESS: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59011,9):
+      см. предыдущее определение "DXGI_STATUS_NO_DESKTOP_ACCESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(16,9): warning C4005: DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59020,9):
+      см. предыдущее определение "DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(17,9): warning C4005: DXGI_STATUS_MODE_CHANGED: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59029,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(18,9): warning C4005: DXGI_STATUS_MODE_CHANGE_IN_PROGRESS: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59038,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGE_IN_PROGRESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(21,9): warning C4005: DXGI_ERROR_INVALID_CALL: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59053,9):
+      см. предыдущее определение "DXGI_ERROR_INVALID_CALL"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(22,9): warning C4005: DXGI_ERROR_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59062,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(23,9): warning C4005: DXGI_ERROR_MORE_DATA: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59071,9):
+      см. предыдущее определение "DXGI_ERROR_MORE_DATA"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(24,9): warning C4005: DXGI_ERROR_UNSUPPORTED: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59080,9):
+      см. предыдущее определение "DXGI_ERROR_UNSUPPORTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(25,9): warning C4005: DXGI_ERROR_DEVICE_REMOVED: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59089,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_REMOVED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(26,9): warning C4005: DXGI_ERROR_DEVICE_HUNG: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59098,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_HUNG"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(27,9): warning C4005: DXGI_ERROR_DEVICE_RESET: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59108,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_RESET"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(28,9): warning C4005: DXGI_ERROR_WAS_STILL_DRAWING: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59117,9):
+      см. предыдущее определение "DXGI_ERROR_WAS_STILL_DRAWING"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(29,9): warning C4005: DXGI_ERROR_FRAME_STATISTICS_DISJOINT: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59127,9):
+      см. предыдущее определение "DXGI_ERROR_FRAME_STATISTICS_DISJOINT"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(30,9): warning C4005: DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59136,9):
+      см. предыдущее определение "DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(31,9): warning C4005: DXGI_ERROR_DRIVER_INTERNAL_ERROR: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59146,9):
+      см. предыдущее определение "DXGI_ERROR_DRIVER_INTERNAL_ERROR"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(32,9): warning C4005: DXGI_ERROR_NONEXCLUSIVE: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59155,9):
+      см. предыдущее определение "DXGI_ERROR_NONEXCLUSIVE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(33,9): warning C4005: DXGI_ERROR_NOT_CURRENTLY_AVAILABLE: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59164,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_CURRENTLY_AVAILABLE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(34,9): warning C4005: DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59174,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(35,9): warning C4005: DXGI_ERROR_REMOTE_OUTOFMEMORY: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59183,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_OUTOFMEMORY"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(917,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59498,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(918,9): warning C4005: D3D11_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59507,9):
+      см. предыдущее определение "D3D11_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(919,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59517,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(920,9): warning C4005: D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59526,9):
+      см. предыдущее определение "D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(608,9): warning C4005: D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59474,9):
+      см. предыдущее определение "D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(609,9): warning C4005: D3D10_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_visuals.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59483,9):
+      см. предыдущее определение "D3D10_ERROR_FILE_NOT_FOUND"
+  
+  tab_world.cpp
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(12,9): warning C4005: DXGI_STATUS_OCCLUDED: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58984,9):
+      см. предыдущее определение "DXGI_STATUS_OCCLUDED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(13,9): warning C4005: DXGI_STATUS_CLIPPED: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(58993,9):
+      см. предыдущее определение "DXGI_STATUS_CLIPPED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(14,9): warning C4005: DXGI_STATUS_NO_REDIRECTION: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59002,9):
+      см. предыдущее определение "DXGI_STATUS_NO_REDIRECTION"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(15,9): warning C4005: DXGI_STATUS_NO_DESKTOP_ACCESS: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59011,9):
+      см. предыдущее определение "DXGI_STATUS_NO_DESKTOP_ACCESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(16,9): warning C4005: DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59020,9):
+      см. предыдущее определение "DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(17,9): warning C4005: DXGI_STATUS_MODE_CHANGED: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59029,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(18,9): warning C4005: DXGI_STATUS_MODE_CHANGE_IN_PROGRESS: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59038,9):
+      см. предыдущее определение "DXGI_STATUS_MODE_CHANGE_IN_PROGRESS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(21,9): warning C4005: DXGI_ERROR_INVALID_CALL: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59053,9):
+      см. предыдущее определение "DXGI_ERROR_INVALID_CALL"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(22,9): warning C4005: DXGI_ERROR_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59062,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(23,9): warning C4005: DXGI_ERROR_MORE_DATA: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59071,9):
+      см. предыдущее определение "DXGI_ERROR_MORE_DATA"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(24,9): warning C4005: DXGI_ERROR_UNSUPPORTED: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59080,9):
+      см. предыдущее определение "DXGI_ERROR_UNSUPPORTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(25,9): warning C4005: DXGI_ERROR_DEVICE_REMOVED: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59089,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_REMOVED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(26,9): warning C4005: DXGI_ERROR_DEVICE_HUNG: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59098,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_HUNG"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(27,9): warning C4005: DXGI_ERROR_DEVICE_RESET: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59108,9):
+      см. предыдущее определение "DXGI_ERROR_DEVICE_RESET"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(28,9): warning C4005: DXGI_ERROR_WAS_STILL_DRAWING: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59117,9):
+      см. предыдущее определение "DXGI_ERROR_WAS_STILL_DRAWING"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(29,9): warning C4005: DXGI_ERROR_FRAME_STATISTICS_DISJOINT: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59127,9):
+      см. предыдущее определение "DXGI_ERROR_FRAME_STATISTICS_DISJOINT"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(30,9): warning C4005: DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59136,9):
+      см. предыдущее определение "DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(31,9): warning C4005: DXGI_ERROR_DRIVER_INTERNAL_ERROR: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59146,9):
+      см. предыдущее определение "DXGI_ERROR_DRIVER_INTERNAL_ERROR"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(32,9): warning C4005: DXGI_ERROR_NONEXCLUSIVE: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59155,9):
+      см. предыдущее определение "DXGI_ERROR_NONEXCLUSIVE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(33,9): warning C4005: DXGI_ERROR_NOT_CURRENTLY_AVAILABLE: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59164,9):
+      см. предыдущее определение "DXGI_ERROR_NOT_CURRENTLY_AVAILABLE"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(34,9): warning C4005: DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59174,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED"
+  
+C:\Users\Lyapos\Documents\sdk\Include\dxgitype.h(35,9): warning C4005: DXGI_ERROR_REMOTE_OUTOFMEMORY: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59183,9):
+      см. предыдущее определение "DXGI_ERROR_REMOTE_OUTOFMEMORY"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(917,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59498,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(918,9): warning C4005: D3D11_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59507,9):
+      см. предыдущее определение "D3D11_ERROR_FILE_NOT_FOUND"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(919,9): warning C4005: D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59517,9):
+      см. предыдущее определение "D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d11.h(920,9): warning C4005: D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59526,9):
+      см. предыдущее определение "D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(608,9): warning C4005: D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59474,9):
+      см. предыдущее определение "D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Users\Lyapos\Documents\sdk\Include\d3d10.h(609,9): warning C4005: D3D10_ERROR_FILE_NOT_FOUND: изменение макроопределения
+  (компиляция исходного файла "tab_world.cpp")
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59483,9):
+      см. предыдущее определение "D3D10_ERROR_FILE_NOT_FOUND"
+  
+LINK : warning LNK4098: библиотека по умолчанию "LIBCMT" конфликтует с использованием других библиотек; используйте /NODEFAULTLIB:library
+  Создание кода
+  2 of 2776 functions (<0.1%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    28 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+freetype64.lib(ftinit.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(ftinit.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(ftbase.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(ftbase.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(ftsynth.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(ftsynth.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(autofit.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(autofit.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(truetype.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(truetype.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(type1.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(type1.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(cff.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(cff.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(type1cid.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(type1cid.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(pfr.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(pfr.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(type42.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(type42.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(winfnt.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(winfnt.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(pcf.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(pcf.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(psaux.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(psaux.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(psmodule.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(psmodule.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(pshinter.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(pshinter.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(raster.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(raster.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(sfnt.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(sfnt.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(smooth.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(smooth.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(bdf.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(bdf.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(ftsystem.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(ftsystem.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(ftbitmap.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(ftbitmap.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(ftgzip.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(ftgzip.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(ftlzw.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(ftlzw.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+freetype64.lib(ftdebug.obj) : warning LNK4099: "freetype.pdb" PDB не найден с "freetype64.lib(ftdebug.obj)" или на "C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\freetype.pdb"; компоновка объекта выполняется как при отсутствии отладочных данных
+  example_win32_directx11.vcxproj -> C:\Users\Lyapos\Desktop\phantom.us\examples\example_win32_directx11\Release\example_win32_directx11.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
